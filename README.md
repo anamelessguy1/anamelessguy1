@@ -2,7 +2,7 @@
 
 ### i make stuff and i like linux
 
-- currently working on **github.com/Wookhq/Lution**
+- currently working on **github.com/Wookhq/Lution** and **github.com/Wookhq/nyxlauncher**
 
 - my site is **[https://anamelessguy1.github.io](https://anamelessguy1.github.io)**
 
